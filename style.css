@@ -1,0 +1,83 @@
+body {
+    font-family: Arial;
+    background: #0f172a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Main container */
+.container {
+    background: #111827;
+    padding: 25px;
+    width: 350px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px #00f5ff;
+    text-align: center;
+    color: white;
+}
+
+h1 {
+    margin-bottom: 20px;
+    color: #00f5ff;
+}
+
+/* Input */
+input {
+    padding: 10px;
+    width: 65%;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    background: #1f2933;
+    color: white;
+}
+
+/* Add button */
+button {
+    padding: 10px;
+    border: none;
+    background: #00f5ff;
+    color: black;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-left: 5px;
+}
+
+button:hover {
+    background: #00c2cc;
+}
+
+/* Task list */
+li {
+    list-style: none;
+    margin: 10px 0;
+    background: #1f2933;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    border-radius: 8px;
+    justify-content: space-between;
+    box-shadow: 0 0 10px #00f5ff;
+}
+
+/* Text */
+span {
+    flex: 1;
+    margin-left: 10px;
+}
+
+/* Delete button */
+li button {
+    background: red;
+    color: white;
+}
+
+li button:hover {
+    background: darkred;
+}
+
+.container:hover {
+    box-shadow: 0 0 30px #00f5ff;
+}
